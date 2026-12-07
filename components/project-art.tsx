@@ -1,0 +1,8 @@
+import { ArrowUpRight, Bot, CalendarDays, HeartHandshake } from 'lucide-react';
+export function ProjectArt({ kind, large = false }: { kind: string; large?: boolean }) {
+  return <div className={`project-art art-${kind} ${large ? 'art-large' : ''}`} aria-hidden="true">
+    {kind === 'tablemate' && <><div className="art-orbit orbit-one"/><div className="art-orbit orbit-two"/><div className="mini-window table-window"><div className="window-dots"><i/><i/><i/></div><div className="chat-line user-line">Hi, can I book a table for two?</div><div className="chat-line bot-line"><span className="bot-mark"><Bot size={13}/></span> Of course. What time works for you?</div><div className="chat-pills"><span>7:00 PM</span><span>7:30 PM</span><span>8:00 PM</span></div><div className="chat-line user-line short">7:30 works!</div><div className="confirm"><CalendarDays size={14}/> Table request ready <b>✓</b></div></div><div className="floating-chip chip-ai">AI concierge <span>●</span></div><div className="floating-chip chip-book">2 guests · 7:30 PM</div></>}
+    {kind === 'empowerher' && <><div className="empower-shape shape-a"/><div className="empower-shape shape-b"/><div className="empower-card"><HeartHandshake size={25}/><span>Community<br/>creates possibility.</span><small>LEARN · CONNECT · GROW</small></div><div className="empower-stamp">E<span>H</span></div></>}
+    {kind === 'savor' && <><div className="savor-disc disc-a"/><div className="savor-disc disc-b"/><div className="savor-menu"><span>THE EVENING TABLE</span><strong>Good food.<br/><em>Better moments.</em></strong><div className="menu-line"/><small>DISCOVER · MENU · RESERVE</small><ArrowUpRight size={17}/></div><div className="savor-tag">A place to gather</div></>}
+  </div>;
+}

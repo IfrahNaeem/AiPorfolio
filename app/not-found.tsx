@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function NotFound(){return <main className="section-wrap" style={{minHeight:'65vh',display:'grid',placeContent:'center',textAlign:'center'}}><p className="section-kicker">404 / NOT FOUND</p><h1 style={{fontSize:'clamp(50px,8vw,90px)',fontWeight:500,letterSpacing:'-.07em'}}>This page took<br/><i style={{fontFamily:'var(--serif)',color:'var(--violet)'}}>another turn.</i></h1><Link href="/" className="button button-primary" style={{justifySelf:'center'}}>Back to home ↗</Link></main>}
